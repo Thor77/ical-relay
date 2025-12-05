@@ -8,5 +8,5 @@ require (
 	github.com/arran4/golang-ical v0.0.0-20190321110053-15f120a86efc
 	github.com/google/uuid v1.1.1
 	github.com/gorilla/mux v1.7.0
-	github.com/sirupsen/logrus v1.4.0
+	github.com/sirupsen/logrus v1.8.3
 )
